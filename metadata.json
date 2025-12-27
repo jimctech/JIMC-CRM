@@ -1,0 +1,5 @@
+{
+  "name": "Fizmoh CRM",
+  "description": "A browser-native, mobile-responsive CRM demo using React, Tailwind, and LocalStorage.",
+  "requestFramePermissions": []
+}
